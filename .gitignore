@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Logs
+*.log
+logs/
+
+# Large generated files - عدّل حسب مشروعك
+data/raw/
+data/downloads/
+outputs/temp/
+tmp/
+
+# ML/cache if too large
+*.pt
+*.bin
+*.onnx
+*.pkl
+*.joblib
+*.faiss
+*.index
