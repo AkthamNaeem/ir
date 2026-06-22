@@ -1,0 +1,44 @@
+# Core
+# numpy>=1.24.0
+# scipy>=1.10.0
+# scikit-learn>=1.3.0
+# pandas>=2.0.0
+
+# NLP
+# nltk>=3.8.0
+
+# Indexing & Retrieval
+# rank-bm25>=0.2.0
+
+# Dense Retrieval
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Evaluation
+# ir-measures>=0.3.0
+
+# API
+fastapi>=0.100.0
+uvicorn>=0.23.0
+# pydantic>=2.0.0
+
+# UI
+# streamlit>=1.28.0
+
+# Visualization
+# matplotlib>=3.7.0
+# seaborn>=0.12.0
+
+# Data Loading
+# ir-datasets>=0.5.0
+
+# Utilities
+# tqdm>=4.65.0
+# joblib>=1.3.0
+# python-dotenv>=1.0.0
+
+# Notebooks
+jupyter>=1.0.0
+ipykernel>=6.25.0
